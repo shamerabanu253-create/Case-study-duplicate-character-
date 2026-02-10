@@ -1,0 +1,15 @@
+import java.util.*;
+
+public class DuplicateCharacterDetector {
+    public static void main(String[] args) {
+        String text = "programming";
+        Set<Character> seen = new HashSet<>();
+        Set<Character> duplicates = new HashSet<>();
+
+        for (char c : text.toCharArray()) {
+            if (!seen.add(c)) duplicates.add(c);
+        }
+
+        System.out.println("Duplicate characters: " + duplicates);
+    }
+}
